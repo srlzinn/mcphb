@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="MAC PHB - Móveis Planejados em Parnaíba-PI. Projetos exclusivos de alto padrão que transformam seu ambiente. Agende sua consultoria gratuita.">
+    <meta name="keywords" content="móveis planejados, cozinhas planejadas, quartos planejados, design premium, móveis sob medida, Parnaíba">
+    <meta name="author" content="MAC PHB Móveis Planejados">
+    <title>MAC PHB | Móveis Planejados de Alto Padrão - Parnaíba-PI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Botão flutuante WhatsApp -->
+    <a href="https://wa.me/5586999999999?text=Olá!%20Vi%20o%20site%20da%20MAC%20PHB%20e%20quero%20transformar%20meu%20ambiente." target="_blank" class="whatsapp-float" id="whatsappBtn">
+        <i class="fab fa-whatsapp"></i>
+        <span class="tooltip">Falar com especialista</span>
+    </a>
+
+    <!-- Header corrigido - sem elementos bugados -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-main">MAC<span class="gold">PHB</span></span>
+                <span class="logo-sub">MÓVEIS PLANEJADOS</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#portfolio">Projetos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#depoimentos">Clientes</a></li>
+                </ul>
+                <a href="https://wa.me/5586999999999?text=Quero%20um%20orçamento%20para%20móveis%20planejados." target="_blank" class="btn-nav-wpp">
+                    <i class="fab fa-whatsapp"></i> Orçamento
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO REFORMULADO - LIMPO E PERSUASIVO -->
+        <section id="home" class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content container">
+                <div class="hero-badge">
+                    <span>✦ ALTO PADRÃO | EXCLUSIVIDADE ✦</span>
+                </div>
+                <h1 class="hero-headline">Transforme sua casa em um ambiente de <span class="gold">alto padrão</span></h1>
+                <p class="hero-subhead">Projetos exclusivos e personalizados que valorizam seu imóvel e refletem sua personalidade.</p>
+                
+                <!-- Prova social -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">4.9</span>
+                        <span class="stat-label">⭐ Avaliação média</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value">+45</span>
+                        <span class="stat-label">Projetos realizados</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value">10+</span>
+                        <span class="stat-label">Anos de experiência</span>
+                    </div>
+                </div>
+                
+                <div class="hero-ctas">
+                    <a href="https://wa.me/5586999999999?text=Quero%20transformar%20meu%20ambiente%20com%20móveis%20planejados." target="_blank" class="btn-primary">
+                        <i class="fab fa-whatsapp"></i> QUERO MEU PROJETO
+                    </a>
+                    <a href="#portfolio" class="btn-secondary">
+                        Ver projetos <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="urgency-banner">
+                    <i class="fas fa-clock"></i>
+                    <span>Atendemos apenas <strong>4 projetos por mês</strong> para garantir qualidade absoluta. Últimas vagas!</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFÓLIO PREMIUM -->
+        <section id="portfolio" class="portfolio fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">NOSSO TRABALHO</span>
+                    <h2 class="section-title">Projetos que <span class="gold">inspiram</span></h2>
+                    <p class="section-subtitle">Ambientes planejados com sofisticação e atenção aos mínimos detalhes</p>
+                </div>
+                
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="cozinhas">Cozinhas</button>
+                    <button class="filter-btn" data-filter="quartos">Quartos</button>
+                    <button class="filter-btn" data-filter="salas">Salas</button>
+                </div>
+
+                <div class="portfolio-grid" id="portfolioGrid">
+                    <div class="portfolio-item" data-category="cozinhas">
+                        <img src="https://images.pexels.com/photos/2635038/pexels-photo-2635038.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cozinha planejada luxo">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Cozina Contemporânea</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="cozinhas">
+                        <img src="https://images.pexels.com/photos/279746/pexels-photo-279746.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cozinha minimalista">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Cozinha Minimalista</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="quartos">
+                        <img src="https://images.pexels.com/photos/1571463/pexels-photo-1571463.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Quarto master">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Suíte Master</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="quartos">
+                        <img src="https://images.pexels.com/photos/1648771/pexels-photo-1648771.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Quarto infantil">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Quarto Infantil</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="salas">
+                        <img src="https://images.pexels.com/photos/276625/pexels-photo-276625.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sala de estar">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Sala Integrada</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="salas">
+                        <img src="https://images.pexels.com/photos/1571468/pexels-photo-1571468.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Home theater">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-search-plus"></i>
+                                <span>Home Theater</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA PÓS PORTFÓLIO -->
+        <section class="cta-portfolio fade-up">
+            <div class="container">
+                <div class="cta-portfolio-box">
+                    <h3>Gostou do que viu?</h3>
+                    <p>Vamos criar um projeto exclusivo para transformar seu ambiente</p>
+                    <a href="https://wa.me/5586999999999?text=Gostei%20dos%20projetos%20do%20site%20e%20quero%20um%20orçamento." target="_blank" class="btn-cta-portfolio">
+                        <i class="fab fa-whatsapp"></i> SOLICITAR ORÇAMENTO
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE + DIFERENCIAIS -->
+        <section id="sobre" class="about fade-up">
+            <div class="container about-grid">
+                <div class="about-content">
+                    <span class="section-tag">QUEM SOMOS</span>
+                    <h2 class="section-title">Mais de <span class="gold">10 anos</span> criando ambientes que emocionam</h2>
+                    <p class="about-text">Na MAC PHB, não fabricamos apenas móveis. Criamos experiências, memórias e espaços que refletem quem você é. Cada projeto é único, pensado nos mínimos detalhes para transformar sua casa em um lugar que você nunca vai querer sair.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Projeto 100% personalizado</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Acabamento premium e ferragens importadas</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Atendimento VIP e consultoria especializada</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Garantia estendida de 5 anos</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/5586999999999?text=Quero%20agendar%20minha%20consultoria%20gratuita." target="_blank" class="btn-outline-gold">
+                        <i class="fab fa-whatsapp"></i> AGENDAR CONSULTORIA GRATUITA
+                    </a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Móveis planejados de luxo">
+                    <div class="about-badge">
+                        <i class="fas fa-medal"></i> Premium Quality
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEPOIMENTOS FORTES -->
+        <section id="depoimentos" class="testimonials fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">CLIENTES SATISFEITOS</span>
+                    <h2 class="section-title">Quem confia, <span class="gold">recomenda</span></h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <i class="fas fa-quote-left"></i>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p>"Minha cozinha era apertada e sem graça. A MAC PHB transformou completamente! Hoje é o ambiente mais bonito da casa. Atendimento impecável do início ao fim."</p>
+                        <div class="testimonial-author">
+                            <strong>Luciana M.</strong>
+                            <span>Cozinha Planejada</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <i class="fas fa-quote-left"></i>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p>"Profissionais extremamente caprichosos. Meu closet ficou dos sonhos, parecia cenário de revista. Entregaram antes do prazo e com qualidade absurda."</p>
+                        <div class="testimonial-author">
+                            <strong>Ricardo A.</strong>
+                            <span>Closet Planejado</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <i class="fas fa-quote-left"></i>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <p>"Trabalho em casa e precisava de um escritório funcional e bonito. A MAC PHB superou todas as expectativas. Recomendo de olhos fechados!"</p>
+                        <div class="testimonial-author">
+                            <strong>Fernanda L.</strong>
+                            <span>Home Office</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESSO SIMPLIFICADO -->
+        <section class="process fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">COMO FUNCIONA</span>
+                    <h2 class="section-title">Seu projeto em <span class="gold">4 passos</span></h2>
+                </div>
+                <div class="process-steps">
+                    <div class="step">
+                        <div class="step-number">01</div>
+                        <h3>Contato</h3>
+                        <p>Fale conosco pelo WhatsApp e agende uma visita gratuita.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">02</div>
+                        <h3>Projeto 3D</h3>
+                        <p>Criamos o layout personalizado e aprovamos com você.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">03</div>
+                        <h3>Fabricação</h3>
+                        <p>Produzimos com materiais premium e controle de qualidade.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">04</div>
+                        <h3>Instalação</h3>
+                        <p>Montagem e entrega com todo cuidado e limpeza.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="cta-final">
+            <div class="container cta-final-container">
+                <div class="cta-final-content">
+                    <h2>Pronto para transformar seu ambiente?</h2>
+                    <p>Fale agora com um especialista e descubra o que podemos fazer pelo seu espaço.</p>
+                    <a href="https://wa.me/5586999999999?text=Quero%20transformar%20meu%20ambiente%20agora%20mesmo!" target="_blank" class="btn-final-wpp">
+                        <i class="fab fa-whatsapp"></i> FALAR COM ESPECIALISTA
+                    </a>
+                    <p class="response-time"><i class="fas fa-clock"></i> Respondemos em até 5 minutos</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">MAC<span class="gold">PHB</span></div>
+                <p>Móveis planejados de alto padrão em Parnaíba - PI. Transformamos sonhos em ambientes reais.</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/mac_phb_/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Parnaíba - PI, Brasil</p>
+                <p><i class="fab fa-whatsapp"></i> (86) 99999-9999</p>
+                <p><i class="far fa-envelope"></i> contato@macphb.com.br</p>
+            </div>
+            <div class="footer-col">
+                <h4>Funcionamento</h4>
+                <p>Seg-Sex: 8h às 18h</p>
+                <p>Sábado: 8h às 12h</p>
+                <p class="footer-note">* Consultoria mediante agendamento</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 MAC PHB Móveis Planejados | Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
